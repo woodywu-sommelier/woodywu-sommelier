@@ -1,18 +1,11 @@
 # Woody Wu
 
-Sommelier, hospitality operator and AI builder. I test and build AI for restaurants, hotels and wine.
+Woody Wu is a sommelier, hospitality operator and AI builder in Western Canada, with dual WSET and ISG Diplomas, who writes The Floor and the Terminal and built The House Somm.
 
-Most AI evals can't tell a good answer from one that would embarrass a restaurant: a wrong price, a bottle that isn't on the list, a booking nobody made. These repos test for that.
+## Three Things To Try
 
-| Repo | What it is |
-|---|---|
-| [hospitality-agent-evals](https://github.com/woodywu-sommelier/hospitality-agent-evals) | Forty guest questions, a price checker, and a scorer that leaves taste to a sommelier. [Try it in your browser](https://huggingface.co/spaces/woodywu-sommelier/aster-room-test) |
-| [constance-test](https://github.com/woodywu-sommelier/constance-test) | Does a wine AI admit what it can't know? Phantom wines, invented citations, forgeries |
-| [hospitality-skills](https://github.com/woodywu-sommelier/hospitality-skills) | Agent skills: wine-list audit, house sommelier, wine fact guard |
-| [wine-judgment-lab](https://github.com/woodywu-sommelier/wine-judgment-lab) | Experiments on wine evidence and model judgment |
+- [Floor-Tested](https://github.com/woodywu-sommelier/hospitality-agent-evals/tree/v0.1.0#floor-tested-in-ci): Run hospitality scenarios in CI. [![Floor-Tested scenario tests](https://img.shields.io/badge/Floor--Tested-scenario%20tests-722539)](https://woodywusommelier.com/floor-tested/)
+- [The Constance Test](https://github.com/woodywu-sommelier/constance-test): Check whether a model invents wine facts.
+- [Hospitality Skills](https://github.com/woodywu-sommelier/hospitality-skills): Read the skills for auditing a list, serving as house sommelier, and checking wine claims.
 
-Also building: **Operator Brief**, a morning podcast triage for hospitality operators. Pilot next.
-
-**For AI teams:** I build test sets on your venue, your list and your failure modes, and review agents before guests see them. [woodywusommelier.com/consulting/ai-teams](https://woodywusommelier.com/consulting/ai-teams/)
-
-Writing: [The Floor and the Terminal](https://floorandterminal.substack.com/) · Data: [Hugging Face](https://huggingface.co/woodywu-sommelier)
+[For AI Teams](https://woodywusommelier.com/consulting/ai-teams/?utm_source=github&utm_medium=readme&utm_content=woodywu-sommelier-profile): Paid pre-launch review and custom hospitality test sets.
