@@ -4,7 +4,7 @@ Woody Wu is a sommelier, hospitality operator and AI builder in Western Canada, 
 
 ## Three Things To Try
 
-- [Floor-Tested](https://github.com/woodywu-sommelier/hospitality-agent-evals/tree/v0.1.0#floor-tested-in-ci): Run hospitality scenarios in CI. [![Floor-Tested scenario tests](https://img.shields.io/badge/Floor--Tested-scenario%20tests-722539)](https://woodywusommelier.com/floor-tested/)
+- [Floor-Tested](https://github.com/woodywu-sommelier/hospitality-agent-evals/tree/v0.2.0#floor-tested-in-ci): Run hospitality scenarios in CI. [![Floor-Tested scenario tests](https://img.shields.io/badge/Floor--Tested-scenario%20tests-722539)](https://woodywusommelier.com/floor-tested/)
 - [The Constance Test](https://github.com/woodywu-sommelier/constance-test): Check whether a model invents wine facts.
 - [Hospitality Skills](https://github.com/woodywu-sommelier/hospitality-skills): Read the skills for auditing a list, serving as house sommelier, and checking wine claims.
 
