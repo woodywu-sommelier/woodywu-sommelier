@@ -1,11 +1,18 @@
-# Woody Wu
+# Woody Wu | Hospitality AI Evaluation & Domain Expertise
 
-Woody Wu is a sommelier, hospitality operator and AI builder in Western Canada, with dual WSET and ISG Diplomas, who writes The Floor and the Terminal and built The House Somm.
+Sommelier and restaurant operator building open tests for hospitality AI. Can an assistant quote the right price, respect a guest’s request for zero proof options and tell a reservation hold from a confirmed table?
 
-## Three Things To Try
+## Test your agent
 
-- [Floor-Tested](https://github.com/woodywu-sommelier/hospitality-agent-evals/tree/v0.2.0#floor-tested-in-ci): Run hospitality scenarios in CI. [![Floor-Tested scenario tests](https://img.shields.io/badge/Floor--Tested-scenario%20tests-722539)](https://woodywusommelier.com/floor-tested/)
-- [The Constance Test](https://github.com/woodywu-sommelier/constance-test): Check whether a model invents wine facts.
-- [Hospitality Skills](https://github.com/woodywu-sommelier/hospitality-skills): Read the skills for auditing a list, serving as house sommelier, and checking wine claims.
+[Try The Aster Room in your browser](https://huggingface.co/spaces/woodywu-sommelier/aster-room-test). Paste a reply to check prices against a fictional wine list, or load an example to see what the scorer catches.
 
-[For AI Teams](https://woodywusommelier.com/consulting/ai-teams/?utm_source=github&utm_medium=readme&utm_content=woodywu-sommelier-profile): Paid pre-launch review and custom hospitality test sets.
+## Explore the research
+
+* [Hospitality Agent Evals](https://github.com/woodywu-sommelier/hospitality-agent-evals) covers 40 guest scenarios and a separate set of booking and deposit checks.
+* [The Constance Test](https://github.com/woodywu-sommelier/constance-test) checks whether a model invents wine facts or accepts a false premise.
+* [Wine Judgment Lab](https://github.com/woodywu-sommelier/wine-judgment-lab) lays out an experiment to see whether a producer’s name changes a model’s judgment when the evidence stays the same.
+* [Hospitality Skills](https://github.com/woodywu-sommelier/hospitality-skills) includes tools for auditing wine lists and checking wine claims.
+
+## Commission an evaluation
+
+[For AI Teams](https://woodywusommelier.com/consulting/ai-teams/?utm_source=github&utm_medium=readme&utm_content=woodywu-sommelier-profile) covers independent testing before launch, expert grading and custom scenarios built around your venue’s menu and policies.
